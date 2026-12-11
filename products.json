@@ -1,0 +1,62 @@
+[
+  {
+    "id": "af1",
+    "name": "Nike Air Force 1",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f0941c36-7783-4626-aa64-4732d0d4663b/AIR+FORCE+1+%2701.png"
+  },
+  {
+    "id": "shox",
+    "name": "Nike Shox TL",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9bbf2ee6-b435-4d5b-a793-54bc00fd90fb/W+NIKE+SHOX+TL.png"
+  },
+  {
+    "id": "tn",
+    "name": "Nike Air Max Plus (TN)",
+    "image": "https://www.theathletesfoot.gr/data/gallery/2024/4d8278379adbe3d5b8462be1029b948c7f0cbda0/6aurora_aj2029-001_phsrh000-2000-huge-6658406eba45a.webp"
+  },
+  {
+    "id": "vomero5",
+    "name": "Nike Zoom Vomero 5",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0adfaefc-a2af-42e6-b93c-db5cd518f9a8/NIKE+ZOOM+VOMERO+5.png"
+  },
+  {
+    "id": "p6000",
+    "name": "Nike P-6000",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c0bef76c-db55-40d4-a8e4-996c31f13f65/NIKE+P-6000.png"
+  },
+  {
+    "id": "am95",
+    "name": "Nike Air Max 95",
+    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/83fe1f44-dc2b-4c95-8a55-0f8416d3f511/AIR+MAX+95+BIG+BBL+PREMIUM.png"
+  },
+  {
+    "id": "tn3",
+    "name": "Nike Air Max Plus TN 3",
+    "image": "https://cms-cdn.thesolesupplier.co.uk/2020/06/nike-tn-air-max-plus-3-white-black-ck6716-100-1.jpg"
+  },
+  {
+    "id": "lv-skate",
+    "name": "Louis Vuitton Skate",
+    "image": "https://us.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton--BWU09OMI02_PM2_Front%20view.jpg?wid=1200"
+  },
+  {
+    "id": "dior-b30",
+    "name": "Dior B30",
+    "image": "https://pbs.twimg.com/media/G1tJ0GPW8AAEjvn.jpg"
+  },
+  {
+    "id": "dior-b22",
+    "name": "Dior B22",
+    "image": "https://images.novelship.com/product/dior_b22__beige_white__3sn231yxx_h160_0_10425.jpeg?fit=fill&bg=FFFFFF&trim=color&q=75&w=1200&h=1200&pad=80&fm=webp&auto=compress"
+  },
+  {
+    "id": "lv-trainer",
+    "name": "Louis Vuitton Trainer",
+    "image": "https://us.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton--BWU00FSC20_PM2_Front%20view.jpg?wid=1200"
+  },
+  {
+    "id": "hoka",
+    "name": "Hoka One One Clifton",
+    "image": "https://dms.deckers.com/hoka/image/upload/t_product-xlarge-wp/v1793115652/1176572-SRMN_1.png?_s=RAABAB0"
+  }
+]
